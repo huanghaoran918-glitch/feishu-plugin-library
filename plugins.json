@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "focus-trend",
+      "name": "精力趋势图",
+      "version": "1.0.0",
+      "category": "数据可视化",
+      "description": "按日期汇总数值，支持平滑曲线、渐变面积、拖拽缩放、快捷日期和自定义区间。",
+      "path": "./plugins/focus-trend/"
+    }
+  ]
+}
